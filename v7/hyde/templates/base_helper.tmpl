@@ -2,7 +2,7 @@
 
 {% macro html_headstart() %}
 <!DOCTYPE html>
-<html \
+<html
 prefix='
 {% if use_open_graph or (twitter_card and twitter_card['use_twitter_cards']) %}
 og: http://ogp.me/ns# article: http://ogp.me/ns/article#
@@ -10,9 +10,9 @@ og: http://ogp.me/ns# article: http://ogp.me/ns/article#
 {% if comment_system == 'facebook' %}
 fb: http://ogp.me/ns/fb#
 {% endif %}
-' \
+'
 {% if use_open_graph or (twitter_card and twitter_card['use_twitter_cards']) %}
-vocab="http://ogp.me/ns" \
+vocab="http://ogp.me/ns"
 {% endif %}
 {% if is_rtl %}
 dir="rtl"

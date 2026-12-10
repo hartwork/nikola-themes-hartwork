@@ -2,18 +2,18 @@
 
 <%def name="html_headstart()">
 <!DOCTYPE html>
-<html \
-prefix='\
-og: http://ogp.me/ns# article: http://ogp.me/ns/article# \
+<html
+prefix='
+og: http://ogp.me/ns# article: http://ogp.me/ns/article#
 %if comment_system == 'facebook':
 fb: http://ogp.me/ns/fb#
 %endif
-' \
-vocab="http://ogp.me/ns" \
+'
+vocab="http://ogp.me/ns"
 % if is_rtl:
-dir="rtl" \
+dir="rtl"
 % endif
-\
+
 lang="${lang}">
 <head>
     <meta charset="utf-8">
